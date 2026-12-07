@@ -65,5 +65,14 @@ window.PowerOnSceneMedia = {
     "L09_P4_p8_s03": {image:"lessons/lesson9/part4/scenes/L09_P4_p8_s03.webp", audio:"lessons/lesson9/part4/scenes/L09_P4_p8_s03.mp3"},
     "L09_P4_p8_s05": {image:"lessons/lesson9/part4/scenes/L09_P4_p8_s05.webp", audio:"lessons/lesson9/part4/scenes/L09_P4_p8_s05.mp3"},
     "L09_P4_p9_s01": {image:"lessons/lesson9/part4/scenes/L09_P4_p9_s01.webp", audio:"lessons/lesson9/part4/scenes/L09_P4_p9_s01.mp3"},
-    "L09_P4_p9_s03": {image:"lessons/lesson9/part4/scenes/L09_P4_p9_s03.webp", audio:"lessons/lesson9/part4/scenes/L09_P4_p9_s03.mp3"}
+    "L09_P4_p9_s03": {image:"lessons/lesson9/part4/scenes/L09_P4_p9_s03.webp", audio:"lessons/lesson9/part4/scenes/L09_P4_p9_s03.mp3"},
+    "L10_P1_p1_s01": {image:"lessons/lesson10/part1/scenes/L10_P1_p1_s01.webp"},
+    "L10_P1_p1_s02": {image:"lessons/lesson10/part1/scenes/L10_P1_p1_s02.webp"},
+    "L10_P1_p1_s03": {image:"lessons/lesson10/part1/scenes/L10_P1_p1_s03.webp"},
+    "L10_P1_p2_s01": {image:"lessons/lesson10/part1/scenes/L10_P1_p2_s01.webp"},
+    "L10_P1_p2_s03": {image:"lessons/lesson10/part1/scenes/L10_P1_p2_s03.webp"},
+    "L10_P1_p2_s04": {image:"lessons/lesson10/part1/scenes/L10_P1_p2_s04.webp"},
+    "L10_P1_p3_s01": {image:"lessons/lesson10/part1/scenes/L10_P1_p3_s01.webp"},
+    "L10_P1_p3_s03": {image:"lessons/lesson10/part1/scenes/L10_P1_p3_s03.webp"},
+    "L10_P1_p3_s04": {image:"lessons/lesson10/part1/scenes/L10_P1_p3_s04.webp"}
 };

@@ -82,3 +82,17 @@ test('Lesson 9 Part 1 uses seven curated scenes and unique media references',()=
   assert.equal(plan[i].image,expected);
  });
 });
+
+test('Lesson 10 Part 1 registers every existing scene with a distinct WebP',()=>{
+ const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+ const dir=path.join(__dirname,'..','lessons');const ctx=vm.createContext({});
+ vm.runInContext(fs.readFileSync(path.join(dir,'lessonData.js'),'utf8')+'\n;this.__lessonScripts=lessonScripts;',ctx);
+ const paras=[1,2,3].map(number=>({number,key:'L10_P1_p'+number,english:ctx.__lessonScripts['L10_P1_p'+number]}));
+ const scenes=core.buildScenes(paras,core.splitSentences,core.CURATED_SCENE_SIZES);
+ const mediaCtx=vm.createContext({window:{}});vm.runInContext(fs.readFileSync(path.join(dir,'sceneMedia.js'),'utf8'),mediaCtx);
+ const plan=JSON.parse(fs.readFileSync(path.join(dir,'scene-plan.json'),'utf8')).scenes.filter(s=>s.part==='L10_P1');
+ assert.equal(scenes.length,9);assert.deepEqual(scenes.map(s=>s.id),plan.map(s=>s.id));
+ assert.deepEqual(scenes.flatMap(s=>s.sentences),paras.flatMap(p=>core.splitSentences(p.english)));
+ const images=scenes.map(s=>mediaCtx.window.PowerOnSceneMedia[s.id].image);assert.equal(new Set(images).size,9);
+ images.forEach((image,i)=>{assert.equal(image,plan[i].image);const b=fs.readFileSync(path.join(dir,'..',image));assert.equal(b.subarray(0,4).toString(),'RIFF');assert.equal(b.subarray(8,12).toString(),'WEBP');});
+});
