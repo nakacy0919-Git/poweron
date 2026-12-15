@@ -111,6 +111,7 @@ function abortSpeechSession() {
 }
 
 function failSpeechRecognition(error) {
+    window.BrowserCompatibilityGuide?.onSpeechError(error?.error || error?.name || String(error || ''));
     // The recognizer is unavailable. Restore buttons so students can retry.
     const reason = error && (error.error || error.message || String(error));
     let guide = '音声認識を開始できません。HTTPSのSafariまたはChromeで開き、マイクの設定とネット接続を確認してください。';
